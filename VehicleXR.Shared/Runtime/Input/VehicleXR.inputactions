@@ -1,0 +1,34 @@
+{
+    "name": "VehicleXR",
+    "maps": [
+        {
+            "name": "VehicleInteraction",
+            "id": "b1e1c1a0-0001-4a00-9a00-000000000001",
+            "actions": [
+                { "name": "Select", "type": "Button", "id": "b1e1c1a0-0001-4a00-9a00-000000000011" },
+                { "name": "Activate", "type": "Button", "id": "b1e1c1a0-0001-4a00-9a00-000000000012" },
+                { "name": "MeasurePoint", "type": "Button", "id": "b1e1c1a0-0001-4a00-9a00-000000000013" },
+                { "name": "ToggleAnnotationMode", "type": "Button", "id": "b1e1c1a0-0001-4a00-9a00-000000000014" },
+                { "name": "TeleportSelect", "type": "Button", "id": "b1e1c1a0-0001-4a00-9a00-000000000015" }
+            ],
+            "bindings": [
+                { "name": "", "id": "b1e1c1a0-0002-4a00-9a00-000000000001", "path": "<XRController>{RightHand}/triggerButton", "action": "Select", "groups": "RightHand" },
+                { "name": "", "id": "b1e1c1a0-0002-4a00-9a00-000000000002", "path": "<XRController>{LeftHand}/triggerButton", "action": "Select", "groups": "LeftHand" },
+                { "name": "", "id": "b1e1c1a0-0002-4a00-9a00-000000000003", "path": "<XRController>{RightHand}/gripButton", "action": "Activate", "groups": "RightHand" },
+                { "name": "", "id": "b1e1c1a0-0002-4a00-9a00-000000000004", "path": "<XRController>{LeftHand}/gripButton", "action": "Activate", "groups": "LeftHand" },
+                { "name": "", "id": "b1e1c1a0-0002-4a00-9a00-000000000005", "path": "<XRController>{RightHand}/primaryButton", "action": "MeasurePoint", "groups": "RightHand" },
+                { "name": "", "id": "b1e1c1a0-0002-4a00-9a00-000000000006", "path": "<XRController>{LeftHand}/secondaryButton", "action": "ToggleAnnotationMode", "groups": "LeftHand" },
+                { "name": "", "id": "b1e1c1a0-0002-4a00-9a00-000000000007", "path": "<XRController>{RightHand}/secondaryButton", "action": "TeleportSelect", "groups": "RightHand" }
+            ]
+        }
+    ],
+    "controlSchemes": [
+        {
+            "name": "Generic XR",
+            "bindingGroup": "Generic XR",
+            "devices": [
+                { "devicePath": "<XRController>", "isOptional": false, "isOR": false }
+            ]
+        }
+    ]
+}
