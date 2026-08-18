@@ -9,7 +9,7 @@ namespace VehicleXR.Quest2
         public bool SupportsPassthrough => false; // no app-usable color passthrough API on Quest 2
         public bool IsHDRP => false;
         public AssetQualityTier AssetQualityTier => AssetQualityTier.Mobile;
-        public bool PrefersHandTracking => false; // controllers by default; flip per-scene if needed
+        public bool PrefersHandTracking => true; // hand tracking added alongside controllers; see QUEST2_HANDTRACKING.md
     }
 
     /// <summary>
